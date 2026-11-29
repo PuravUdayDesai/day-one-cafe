@@ -6,6 +6,36 @@
 
 const episodes = [
   {
+    episode: "Week 5 · 5",
+    title: "Customer Discovery (Part-2)",
+    thumbnail: "thumbnails/w5e5.jpg",
+    url: "https://lnkd.in/p/g2DM97qR",
+  },
+  {
+    episode: "Week 5 · 4",
+    title: "Customer Discovery (Part-1)",
+    thumbnail: "thumbnails/w5e4.jpg",
+    url: "https://lnkd.in/p/gEZwBcnF",
+  },
+  {
+    episode: "Week 5 · 3",
+    title: "Anatomy of Video",
+    thumbnail: "thumbnails/w5e3.jpg",
+    url: "https://lnkd.in/p/g5tK3wkR",
+  },
+  {
+    episode: "Week 5 · 2",
+    title: "Funnel Analysis",
+    thumbnail: "thumbnails/w5e2.jpg",
+    url: "https://lnkd.in/p/gjyPZvpH",
+  },
+  {
+    episode: "Week 5 · 1",
+    title: "What Are the Success Metrics?",
+    thumbnail: "thumbnails/w5e1.jpg",
+    url: "https://lnkd.in/p/gqMsygtv",
+  },
+  {
     episode: 20,
     title: "Concierge MVP vs Wizard of Oz MVP",
     thumbnail: "thumbnails/episode-20.jpg",
