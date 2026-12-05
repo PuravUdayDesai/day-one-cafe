@@ -3,44 +3,45 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Day One Cafe</title>
+    <title>Day One Stories</title>
     <meta
       name="description"
-      content="Product and Entrepreneurship lessons, Monday to Friday at 7 AM PT. By John and Json."
+      content="PM + Entrepreneurship, one story at a time. New episodes Monday to Friday at 7 AM PT."
     />
-    <meta name="theme-color" content="#FCF5E3" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <meta property="og:title" content="Day One Cafe" />
+    <meta name="theme-color" content="#FAFAF5" />
+    <link rel="icon" href="favicon.svg?v=stories-1" type="image/svg+xml" />
+    <meta property="og:title" content="Day One Stories" />
     <meta
       property="og:description"
-      content="Product and Entrepreneurship lessons, Monday to Friday at 7 AM PT."
+      content="PM + Entrepreneurship, one story at a time. New episodes Monday to Friday at 7 AM PT."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://puravudaydesai.github.io/day-one-cafe/" />
     <meta
       property="og:image"
-      content="https://puravudaydesai.github.io/day-one-cafe/thumbnails/episode-1.png"
+      content="https://puravudaydesai.github.io/day-one-cafe/og-image.jpg"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Luckiest+Guy&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=stories-1" />
   </head>
   <body>
     <header class="masthead">
-      <h1>
-        <span>Day One</span>
-        <span class="cafe">Cafe</span>
-      </h1>
-      <p class="byline">By John &amp; Json</p>
-      <p class="schedule">
-        Product &amp; Entrepreneurship lessons
-        <span>Monday to Friday, 7 AM PT</span>
-      </p>
+      <span class="confetti c1" aria-hidden="true"></span>
+      <span class="confetti c2" aria-hidden="true"></span>
+      <span class="confetti c3" aria-hidden="true"></span>
+      <span class="confetti c4" aria-hidden="true"></span>
+      <span class="confetti c5" aria-hidden="true"></span>
+      <span class="confetti c6" aria-hidden="true"></span>
+
+      <p class="ribbon">Mon – Fri · 7 AM PT</p>
+      <h1>Day One Stories</h1>
+      <p class="tagline">PM + Entrepreneurship, one story at a time</p>
       <a
         class="follow"
         href="https://www.linkedin.com/in/puravudaydesai/"
@@ -50,9 +51,19 @@
       >
     </header>
     <main>
-      <ul class="episodes" id="episodes"></ul>
+      <section aria-labelledby="stories-heading">
+        <h2 class="divider" id="stories-heading"><span>Latest stories</span></h2>
+        <ul class="episodes" id="stories"></ul>
+      </section>
+      <section aria-labelledby="archive-heading">
+        <h2 class="divider divider-archive" id="archive-heading">
+          <span>From the Day One Cafe archive</span>
+        </h2>
+        <ul class="episodes" id="archive"></ul>
+      </section>
     </main>
-    <script src="episodes.js"></script>
-    <script src="site.js"></script>
+    <footer class="footer">New episodes Mon – Fri</footer>
+    <script src="episodes.js?v=stories-1"></script>
+    <script src="site.js?v=stories-1"></script>
   </body>
 </html>

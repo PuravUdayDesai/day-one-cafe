@@ -1,36 +1,43 @@
 // Add each new episode at the top of this list.
-// 1. Put the thumbnail in thumbnails/ (example: thumbnails/episode-2.png).
-// 2. Copy an entry below and fill in the episode number, title, and thumbnail.
+// 1. Put the thumbnail in thumbnails/ (example: thumbnails/dos-w2e1.jpg).
+// 2. Copy an entry below and fill in the episode, title, and thumbnail.
 // 3. Paste the video link into url. Leave "" until you have it.
-// 4. Commit and push. The site updates on GitHub Pages.
+// 4. Keep series: "stories" for Day One Stories episodes. Entries without it
+//    are shown under "From the Day One Cafe archive".
+// 5. Commit and push. The site updates on GitHub Pages.
 
 const episodes = [
   {
     episode: "Day One Stories · Week 1 · 5",
+    series: "stories",
     title: "POC vs Prototype vs MVP",
     thumbnail: "thumbnails/dos-w1e5.jpg",
     url: "https://lnkd.in/p/gjzRj_kE",
   },
   {
     episode: "Day One Stories · Week 1 · 4",
+    series: "stories",
     title: "Usability Testing",
     thumbnail: "thumbnails/dos-w1e4.jpg",
     url: "https://lnkd.in/p/g3_Q4T7P",
   },
   {
     episode: "Day One Stories · Week 1 · 3",
+    series: "stories",
     title: "Low Fidelity vs High Fidelity",
     thumbnail: "thumbnails/dos-w1e3.jpg",
     url: "https://lnkd.in/p/gfHQvV83",
   },
   {
     episode: "Day One Stories · Week 1 · 2",
+    series: "stories",
     title: "MVP vs MLP vs MMP",
     thumbnail: "thumbnails/dos-w1e2.jpg",
     url: "https://lnkd.in/p/gNdiJUZY",
   },
   {
     episode: "Day One Stories · Week 1 · 1",
+    series: "stories",
     title: "Minimum Viable Product",
     thumbnail: "thumbnails/dos-w1e1.jpg",
     url: "https://lnkd.in/p/gwvzCiEf",
