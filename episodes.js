@@ -6,6 +6,36 @@
 
 const episodes = [
   {
+    episode: "Day One Stories · Week 1 · 5",
+    title: "POC vs Prototype vs MVP",
+    thumbnail: "thumbnails/dos-w1e5.jpg",
+    url: "https://lnkd.in/p/gjzRj_kE",
+  },
+  {
+    episode: "Day One Stories · Week 1 · 4",
+    title: "Usability Testing",
+    thumbnail: "thumbnails/dos-w1e4.jpg",
+    url: "https://lnkd.in/p/g3_Q4T7P",
+  },
+  {
+    episode: "Day One Stories · Week 1 · 3",
+    title: "Low Fidelity vs High Fidelity",
+    thumbnail: "thumbnails/dos-w1e3.jpg",
+    url: "https://lnkd.in/p/gfHQvV83",
+  },
+  {
+    episode: "Day One Stories · Week 1 · 2",
+    title: "MVP vs MLP vs MMP",
+    thumbnail: "thumbnails/dos-w1e2.jpg",
+    url: "https://lnkd.in/p/gNdiJUZY",
+  },
+  {
+    episode: "Day One Stories · Week 1 · 1",
+    title: "Minimum Viable Product",
+    thumbnail: "thumbnails/dos-w1e1.jpg",
+    url: "https://lnkd.in/p/gwvzCiEf",
+  },
+  {
     episode: "Week 5 · 5",
     title: "Customer Discovery (Part-2)",
     thumbnail: "thumbnails/w5e5.jpg",
